@@ -1,5 +1,7 @@
 # Release a new version
 
+# DEPRECATED now use steuptools_scm
+
 To release version we use [bumpr](https://github.com/noirbizarre/bumpr)
 
 # Prepare the release
