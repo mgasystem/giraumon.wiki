@@ -1,1 +1,3 @@
-Welcome to the giraumon wiki!
+# Giraumon
+
+* [Developer](Developer.md)
